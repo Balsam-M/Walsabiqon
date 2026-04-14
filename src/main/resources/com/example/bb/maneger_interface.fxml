@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="695.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.ManegerController">
+   <children>
+      <ImageView fitHeight="702.0" fitWidth="613.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <Text layoutX="222.0" layoutY="73.0" strokeType="OUTSIDE" strokeWidth="0.0" text="إدارة والسابقون" wrappingWidth="187.73670959472656">
+         <font>
+            <Font name="Arabic Typesetting" size="52.0" />
+         </font>
+         <effect>
+            <DropShadow height="30.0" radius="13.25" width="25.0">
+               <color>
+                  <Color red="0.9473684430122375" green="0.6812865734100342" blue="0.3333333432674408" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Text>
+      <TableView fx:id="studentable" layoutX="41.0" layoutY="165.0" prefHeight="414.0" prefWidth="532.0" visible="false">
+        <columns>
+          <TableColumn fx:id="circle_nameStu" prefWidth="75.0" text="اسم الحلقة" />
+          <TableColumn fx:id="teacher_nameStu" prefWidth="86.4000244140625" text="اسم المشرفة" />
+            <TableColumn fx:id="addressStu" prefWidth="64.00001525878906" text="العنوان" />
+            <TableColumn fx:id="bdateStu" prefWidth="75.0" text="تاريخ الميلاد" />
+            <TableColumn fx:id="emailStu" prefWidth="88.79998779296875" text="البريد الالكتروني" />
+            <TableColumn fx:id="student_nameStu" prefWidth="78.39996337890625" text="اسم الطالبة" />
+            <TableColumn fx:id="student_idStu" prefWidth="59.20001220703125" text="رقم الطالبة" />
+        </columns>
+      </TableView>
+      <Button fx:id="student_info" layoutX="486.0" layoutY="113.0" mnemonicParsing="false" onAction="#showstu_table" prefHeight="35.0" prefWidth="84.0" style="-fx-background-color: #efa949;" text="الطالبات" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="teacher_info" layoutX="371.0" layoutY="113.0" mnemonicParsing="false" onAction="#showteach_table" prefHeight="35.0" prefWidth="84.0" style="-fx-background-color: #efa949;" text="المشرفات">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="circle_info" layoutX="260.0" layoutY="113.0" mnemonicParsing="false" onAction="#shoecircle_table" prefHeight="34.0" prefWidth="84.0" style="-fx-background-color: #efa949;" text="الحلقات">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="exam_info" layoutX="154.0" layoutY="113.0" mnemonicParsing="false" onAction="#showexam_table" prefHeight="35.0" prefWidth="84.0" style="-fx-background-color: #efa949;" text="التقييمات">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="report" layoutX="41.0" layoutY="113.0" mnemonicParsing="false" onAction="#finalreport" prefHeight="24.0" prefWidth="84.0" style="-fx-background-color: #efa949;" text="تقارير" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="search_stu" layoutX="329.0" layoutY="599.0" mnemonicParsing="false" onAction="#searchstudent" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="البحث عن طالبة " textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="delete_student" layoutX="38.0" layoutY="599.0" mnemonicParsing="false" onAction="#deletestudent" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="حذف طالبة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="add_student" layoutX="456.0" layoutY="599.0" mnemonicParsing="false" onAction="#addstudent" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="اضافة طالبة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="update_student" layoutX="165.0" layoutY="599.0" mnemonicParsing="false" onAction="#updatestudent" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="تعديل بيانات طالبة" textAlignment="CENTER" visible="false" wrapText="true">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <TableView fx:id="teachertable" layoutX="41.0" layoutY="170.0" prefHeight="401.0" prefWidth="532.0" visible="false">
+        <columns>
+          <TableColumn fx:id="circle_nameTeach" prefWidth="104.80001449584961" text="اسم الحلقة" />
+            <TableColumn fx:id="addressTeach" prefWidth="57.5999755859375" text="العنوان" />
+            <TableColumn fx:id="bdateTeach" prefWidth="79.20002746582031" text="تاريخ الميلاد" />
+            <TableColumn fx:id="emailTeach" prefWidth="105.60003662109375" text="البريد الالكتروني" />
+            <TableColumn fx:id="teacher_nameTeach" prefWidth="88.0" text="اسم المشرفة" />
+            <TableColumn fx:id="teacher_idTeac" prefWidth="97.60009765625" text="رقم المشرفة" />
+        </columns>
+      </TableView>
+      <Button fx:id="search_teach" layoutX="323.0" layoutY="608.0" mnemonicParsing="false" onAction="#searchteacher" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="البحث عن مشرفة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="add_teacher" layoutX="449.0" layoutY="608.0" mnemonicParsing="false" onAction="#addteasher" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="اضافة مشرفة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="update_teacher" layoutX="171.0" layoutY="608.0" mnemonicParsing="false" onAction="#updateteacher" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="تعديل بيانات مشرفة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="delete_teacher" layoutX="44.0" layoutY="608.0" mnemonicParsing="false" onAction="#deleteteacher" prefHeight="42.0" prefWidth="120.0" style="-fx-background-color: #b5c17f;" text="حذف مشرفة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <TableView fx:id="circletable" layoutX="41.0" layoutY="164.0" prefHeight="364.0" prefWidth="532.0" visible="false">
+         <columns>
+            <TableColumn fx:id="numberof_stuCircle" prefWidth="144.00002670288086" text="عدد الطالبات في الحلقة" />
+            <TableColumn fx:id="circle_hourCircle" prefWidth="102.39997863769531" text="وقت الحلقة" />
+            <TableColumn fx:id="teacher_nameCircle" prefWidth="107.20001220703125" text="اسم المشرفة" />
+            <TableColumn fx:id="circle_nameCircle" prefWidth="92.79998779296875" text="اسم الحلقة" />
+            <TableColumn fx:id="circle_idCircle" prefWidth="88.0" text="رقم الحلقة" />
+         </columns>
+      </TableView>
+      <Button fx:id="search_circle" layoutX="334.0" layoutY="577.0" mnemonicParsing="false" onAction="#searchcircle" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="البحث عن حلقة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="add_circle" layoutX="464.0" layoutY="577.0" mnemonicParsing="false" onAction="#addcircle" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="إضافة حلقة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="delete_circle" layoutX="40.0" layoutY="577.0" mnemonicParsing="false" onAction="#deletecircle" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="حذف حلقة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="update_circle" layoutX="167.0" layoutY="577.0" mnemonicParsing="false" onAction="#updatecircle" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="تعديل حلقة" textAlignment="CENTER" visible="false">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <TableView fx:id="examtable" layoutX="65.0" layoutY="168.0" prefHeight="390.0" prefWidth="484.0">
+         <columns>
+            <TableColumn fx:id="markMark" prefWidth="102.39997863769531" text="العلامة" />
+            <TableColumn fx:id="exam_nameMark" prefWidth="92.79998779296875" text="اسم الجزء" />
+            <TableColumn fx:id="exam_idMark" prefWidth="96.79998779296875" text="رقم الامتحان" />
+            <TableColumn fx:id="stu_fullnameMark" prefWidth="99.20001220703125" text="اسم الطالب" />
+            <TableColumn fx:id="student_idMark" prefWidth="92.79998779296875" text="رقم الطالب" />
+         </columns>
+      </TableView>
+      <Button fx:id="delete_mark" layoutX="43.0" layoutY="570.0" mnemonicParsing="false" onAction="#deletemark" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="حذف علامة" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="add_mark" layoutX="461.0" layoutY="570.0" mnemonicParsing="false" onAction="#addmark" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="إضافة علامة" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="search_mark" layoutX="347.0" layoutY="570.0" mnemonicParsing="false" onAction="#searchmark" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="البحث عن علامة" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="update_mark" layoutX="164.0" layoutY="570.0" mnemonicParsing="false" onAction="#updatemark" prefHeight="42.0" prefWidth="110.0" style="-fx-background-color: #b5c17f;" text="تعديل علامة" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="certificate" layoutX="223.0" layoutY="619.0" mnemonicParsing="false" onAction="#send_certificate" prefHeight="45.0" prefWidth="158.0" style="-fx-background-color: #b5c17f;" text="إرسال شهادة تقدير" textAlignment="CENTER">
+         <font>
+            <Font name="Andalus" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="arrow" layoutX="539.0" layoutY="27.0" mnemonicParsing="false" onAction="#BackArrow" prefHeight="40.0" prefWidth="42.0" style="-fx-background-color: #FFFFFF;">
+         <graphic>
+            <ImageView fitHeight="29" fitWidth="35" preserveRatio="true" rotate="270">
+               <image>
+                  <Image url="@../../../imeges/share.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Pane fx:id="SearchStudent_pane" layoutX="123.0" layoutY="162.0" prefHeight="421.0" prefWidth="358.0" visible="false">
+         <children>
+            <ImageView fitHeight="427.0" fitWidth="366.0" layoutX="-4.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="105.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="البحث عن طالبة وفق:">
+               <font>
+                  <Font name="Arabic Typesetting" size="30.0" />
+               </font>
+            </Text>
+            <Label layoutX="245.0" layoutY="219.0" prefHeight="35.0" prefWidth="81.0" text="الاسم الأخير:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="lnameText_S" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="224.0" prefHeight="19.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="245.0" layoutY="131.0" prefHeight="35.0" prefWidth="81.0" text="رقم الهوية: " textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="idText_S" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="135.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="245.0" layoutY="178.0" prefHeight="35.0" prefWidth="81.0" text="الاسم الأول:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="fnameText_S" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="182.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="260.0" layoutY="86.0" prefHeight="35.0" prefWidth="50.0" text="الايميل:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="emailText_S" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="90.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="260.0" layoutY="265.0" prefHeight="35.0" prefWidth="50.0" text="العنوان:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="addressText_S" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="270.0" prefHeight="17.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Button fx:id="searchStu_Pane" layoutX="113.0" layoutY="330.0" mnemonicParsing="false" onAction="#searchStudent_pane" prefHeight="8.0" prefWidth="133.0" style="-fx-background-color: #efa949;" text="بحث">
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <Pane fx:id="SearchTeacher_pane" layoutX="128.0" layoutY="177.0" prefHeight="421.0" prefWidth="358.0" visible="false">
+         <children>
+            <ImageView fitHeight="427.0" fitWidth="366.0" layoutX="-4.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="105.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="البحث عن مشرفة وفق:">
+               <font>
+                  <Font name="Arabic Typesetting" size="30.0" />
+               </font>
+            </Text>
+            <Label layoutX="245.0" layoutY="219.0" prefHeight="35.0" prefWidth="81.0" text="الاسم الأخير:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="lnameText_T" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="224.0" prefHeight="19.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="245.0" layoutY="131.0" prefHeight="35.0" prefWidth="81.0" text="رقم الهوية: " textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="idText_T" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="135.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="245.0" layoutY="178.0" prefHeight="35.0" prefWidth="81.0" text="الاسم الأول:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="fnameText_T" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="182.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="260.0" layoutY="86.0" prefHeight="35.0" prefWidth="50.0" text="الايميل:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="emailText_T" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="90.0" prefHeight="27.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Label layoutX="260.0" layoutY="265.0" prefHeight="35.0" prefWidth="50.0" text="العنوان:" textFill="#527617">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="addressText_T" alignment="CENTER_RIGHT" layoutX="74.0" layoutY="270.0" prefHeight="17.0" prefWidth="149.0">
+               <effect>
+                  <DropShadow height="10.0" radius="4.5" width="10.0">
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.16078431904315948" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </TextField>
+            <Button fx:id="searchTeach_Pane" layoutX="113.0" layoutY="330.0" mnemonicParsing="false" onAction="#searchTeacher_pane" prefHeight="8.0" prefWidth="133.0" style="-fx-background-color: #efa949;" text="بحث">
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <Pane fx:id="searchCirclePane" layoutX="128.0" layoutY="177.0" prefHeight="421.0" prefWidth="358.0" visible="false">
+         <children>
+            <ImageView fitHeight="427.0" fitWidth="366.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="214.0" layoutY="115.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ادخل رقم للحلقة">
+               <font>
+                  <Font name="Calibri" size="20.0" />
+               </font>
+            </Text>
+            <TextField fx:id="CircleId_Text" alignment="CENTER" layoutX="39.0" layoutY="98.0" prefHeight="25.0" prefWidth="149.0" />
+            <Text layoutX="212.0" layoutY="178.0" strokeType="OUTSIDE" strokeWidth="0.0" text="أدخل اسم للحلقة">
+               <font>
+                  <Font name="Calibri" size="20.0" />
+               </font>
+            </Text>
+            <TextField fx:id="CircleTime_Text" alignment="CENTER" layoutX="39.0" layoutY="230.0" prefHeight="25.0" prefWidth="149.0" />
+            <Text layoutX="217.0" layoutY="235.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ادخل الوقت المناسب للحلقة" textAlignment="CENTER" wrappingWidth="109.99999999999994">
+               <font>
+                  <Font name="Calibri" size="20.0" />
+               </font>
+            </Text>
+            <TextField fx:id="circleName_Text" alignment="CENTER" layoutX="39.0" layoutY="161.0" prefHeight="18.0" prefWidth="149.0" />
+            <Button fx:id="searchCircle_pane" layoutX="98.0" layoutY="313.0" mnemonicParsing="false" onAction="#searchCircle_pane" prefHeight="25.0" prefWidth="171.0" style="-fx-background-color: #b5c17f;" text="بحث" textAlignment="CENTER">
+               <font>
+                  <Font name="Calibri" size="24.0" />
+               </font>
+            </Button>
+            <Text layoutX="116.0" layoutY="53.0" strokeType="OUTSIDE" strokeWidth="0.0" text="البحث عن حلقة وفق:">
+               <font>
+                  <Font name="Arabic Typesetting" size="30.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane fx:id="AddNewMark_Pane" layoutX="128.0" layoutY="170.0" prefHeight="421.0" prefWidth="358.0" visible="false">
+         <children>
+            <ImageView fitHeight="427.0" fitWidth="366.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="117.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ادراج علامة جديدة" wrappingWidth="133.0">
+               <font>
+                  <Font name="Arabic Typesetting" size="30.0" />
+               </font>
+            </Text>
+            <Text layoutX="222.0" layoutY="122.0" strokeType="OUTSIDE" strokeWidth="0.0" text="اختر رقم الطالبة">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <Text layoutX="238.0" layoutY="191.0" strokeType="OUTSIDE" strokeWidth="0.0" text="اختر الجزء">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <Text layoutX="246.0" layoutY="263.0" strokeType="OUTSIDE" strokeWidth="0.0" text="العلامة">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <ComboBox fx:id="stuCombo" layoutX="57.0" layoutY="105.0" prefWidth="150.0" style="-fx-background-color: #b5c17f;" />
+            <ComboBox fx:id="partCombo" layoutX="57.0" layoutY="174.0" prefWidth="150.0" style="-fx-background-color: #b5c17f;" />
+            <TextField fx:id="markTextField" layoutX="58.0" layoutY="246.0" />
+            <Button fx:id="addMarkPane" layoutX="117.0" layoutY="320.0" mnemonicParsing="false" onAction="#addMark_Pane" prefHeight="25.0" prefWidth="133.0" style="-fx-background-color: #efa949;" text="ادراج">
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <Pane fx:id="SearchMarkPane" layoutX="128.0" layoutY="148.0" prefHeight="421.0" prefWidth="358.0" visible="false">
+         <children>
+            <ImageView fitHeight="460.0" fitWidth="366.0" layoutX="-4.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="127.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="البحث وفق:" wrappingWidth="133.0">
+               <font>
+                  <Font name="Arabic Typesetting" size="30.0" />
+               </font>
+            </Text>
+            <Text layoutX="232.0" layoutY="132.0" strokeType="OUTSIDE" strokeWidth="0.0" text="اختر رقم الطالبة">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <Text layoutX="248.0" layoutY="201.0" strokeType="OUTSIDE" strokeWidth="0.0" text="اختر الجزء">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <Text layoutX="256.0" layoutY="273.0" strokeType="OUTSIDE" strokeWidth="0.0" text="العلامة">
+               <font>
+                  <Font name="Calibri Bold" size="16.0" />
+               </font>
+            </Text>
+            <ComboBox fx:id="stuCombo_S" layoutX="67.0" layoutY="115.0" prefWidth="150.0" style="-fx-background-color: #b5c17f;" />
+            <ComboBox fx:id="partCombo_S" layoutX="67.0" layoutY="184.0" prefWidth="150.0" style="-fx-background-color: #b5c17f;" />
+            <TextField fx:id="markTextField_S" layoutX="68.0" layoutY="256.0" />
+            <Button fx:id="searchMarkbtnPane" layoutX="113.0" layoutY="324.0" mnemonicParsing="false" onAction="#searchMark_btnPane" prefHeight="25.0" prefWidth="133.0" style="-fx-background-color: #efa949;" text="بحث">
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <Pane fx:id="ReportPane" layoutX="152.0" layoutY="198.0" prefHeight="345.0" prefWidth="300.0">
+         <children>
+            <ImageView fitHeight="364.0" fitWidth="300.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/background.jpeg" />
+               </image>
+            </ImageView>
+            <Text layoutX="71.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" text="إنشاء تقارير">
+               <font>
+                  <Font name="Calibri Bold" size="36.0" />
+               </font>
+            </Text>
+            <Button fx:id="studentReportBtn" layoutX="71.0" layoutY="102.0" mnemonicParsing="false" onAction="#studentReport_Btn" prefHeight="2.0" prefWidth="158.0" style="-fx-background-color: #efa949;" text="للطالبات والمشرفات">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.2862745225429535" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Button>
+            <Button fx:id="circleReportBtn" layoutX="71.0" layoutY="171.0" mnemonicParsing="false" onAction="#circleReport_Btn" prefHeight="8.0" prefWidth="158.0" style="-fx-background-color: #efa949;" text="للحلقات">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.2862745225429535" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Button>
+            <ImageView fitHeight="99.0" fitWidth="62.0" layoutX="14.0" layoutY="248.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/icon.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="avg" layoutX="71.0" layoutY="237.0" mnemonicParsing="false" onAction="#AvgBtn" prefHeight="8.0" prefWidth="158.0" style="-fx-background-color: #efa949;" text="متوسط العلامات">
+               <font>
+                  <Font name="Calibri Bold" size="18.0" />
+               </font>
+               <effect>
+                  <DropShadow>
+                     <color>
+                        <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.2862745225429535" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</Pane>

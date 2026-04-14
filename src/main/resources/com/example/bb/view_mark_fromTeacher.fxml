@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="686.0" prefWidth="921.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.View_Marks_FromTeacher_Controller">
+   <children>
+      <ImageView fitHeight="695.0" fitWidth="604.0" layoutY="-2.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <TableView fx:id="marks_table" layoutX="45.0" layoutY="112.0" prefHeight="478.0" prefWidth="514.0">
+        <columns>
+          <TableColumn fx:id="marks" prefWidth="112.80001068115234" style="-fx-font-size: 16; -fx-font-family: Calibri;" text="العلامة" />
+            <TableColumn fx:id="part_name" prefWidth="115.20001220703125" style="-fx-font-size: 16; -fx-font-family: Calibri;" text="الجزء" />
+            <TableColumn fx:id="student_name" prefWidth="163.99993896484375" style="-fx-font-size: 16; -fx-font-family: Calibri;" text="اسم الطالبة" />
+            <TableColumn fx:id="student_id" prefWidth="123.19998168945312" style="-fx-font-size: 16; -fx-font-family: Calibri;" text="رقم الطالبة" />
+        </columns>
+      </TableView>
+      <Text layoutX="204.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="كشف علامات طالباتي" textAlignment="CENTER" wrappingWidth="196.53668212890625">
+         <font>
+            <Font name="Arabic Typesetting" size="36.0" />
+         </font>
+      </Text>
+      <Button fx:id="arrow" layoutX="516.0" layoutY="25.0" mnemonicParsing="false" onAction="#backArrow" prefHeight="40.0" prefWidth="31.0" style="-fx-background-color: #FFFFFF;">
+         <graphic>
+            <ImageView fitHeight="29" fitWidth="35" preserveRatio="true" rotate="270">
+               <image>
+                  <Image url="@../../../imeges/share.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="insert" layoutX="45.0" layoutY="612.0" mnemonicParsing="false" onAction="#insert_mark" prefHeight="25.0" prefWidth="112.0" style="-fx-background-color: #EFA949;" text="اضافة علامة">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+         <effect>
+            <DropShadow height="70.13" radius="28.714999999999996" width="46.73">
+               <color>
+                  <Color red="0.9052631855010986" green="0.7045965194702148" blue="0.4593372344970703" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Button>
+      <Button fx:id="update" layoutX="244.0" layoutY="612.0" mnemonicParsing="false" onAction="#update_mark" prefHeight="25.0" prefWidth="112.0" style="-fx-background-color: #EFA949;" text="تعديل علامة">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+         <effect>
+            <DropShadow height="70.13" radius="28.714999999999996" width="46.73">
+               <color>
+                  <Color red="0.9052631855010986" green="0.7045965194702148" blue="0.4593372344970703" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Button>
+      <Button fx:id="delete" layoutX="447.0" layoutY="612.0" mnemonicParsing="false" onAction="#delete_mark" prefHeight="25.0" prefWidth="112.0" style="-fx-background-color: #EFA949;" text="حذف علامة">
+         <font>
+            <Font name="Calibri Bold" size="18.0" />
+         </font>
+         <effect>
+            <DropShadow height="70.13" radius="28.714999999999996" width="46.73">
+               <color>
+                  <Color red="0.9052631855010986" green="0.7045965194702148" blue="0.4593372344970703" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Button>
+      <Pane fx:id="select_toInsert" layoutX="604.0" prefHeight="686.0" prefWidth="316.0" style="-fx-background-color: #b5c17f; -fx-border-color: #efa949;" visible="false">
+         <children>
+            <Text layoutX="64.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="تحرير العلامات" wrappingWidth="188.0">
+               <font>
+                  <Font name="Calibri" size="36.0" />
+               </font>
+            </Text>
+            <ComboBox fx:id="stu_id" layoutX="39.0" layoutY="181.0" prefHeight="25.0" prefWidth="142.0" style="-fx-background-color: #efa949;" />
+            <ComboBox fx:id="parts" layoutX="39.0" layoutY="251.0" prefHeight="25.0" prefWidth="142.0" style="-fx-background-color: #efa949;" />
+            <TextField fx:id="mark" layoutX="39.0" layoutY="324.0" />
+            <Button fx:id="save" layoutX="64.0" layoutY="424.0" mnemonicParsing="false" onAction="#save_mark" prefHeight="35.0" prefWidth="188.0" style="-fx-background-color: #EFA949;" text="حفظ">
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+               <effect>
+                  <DropShadow height="37.38" radius="23.6125" width="59.07">
+                     <color>
+                        <Color red="0.9157894849777222" green="0.7232475876808167" blue="0.4714619815349579" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Button>
+            <Text layoutX="208.0" layoutY="199.0" strokeType="OUTSIDE" strokeWidth="0.0" text="رقم الطالبة">
+               <font>
+                  <Font name="Calibri" size="24.0" />
+               </font>
+            </Text>
+            <Text layoutX="242.0" layoutY="269.0" strokeType="OUTSIDE" strokeWidth="0.0" text="الجزء">
+               <font>
+                  <Font name="Calibri" size="24.0" />
+               </font>
+            </Text>
+            <Text layoutX="235.0" layoutY="343.0" strokeType="OUTSIDE" strokeWidth="0.0" text="العلامة">
+               <font>
+                  <Font name="Calibri" size="24.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+   </children>
+</Pane>

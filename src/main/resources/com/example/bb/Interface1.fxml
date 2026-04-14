@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="695.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.Interface1">
+   <children>
+      <ImageView fitHeight="702.0" fitWidth="613.0" layoutX="-4.0" layoutY="-3.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <Text layoutX="489.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="الرئيسية" textAlignment="CENTER" wrappingWidth="99.73675155639648">
+         <font>
+            <Font name="Arial Unicode MS" size="24.0" />
+         </font>
+      </Text>
+      <Text fx:id="welcome" layoutX="465.0" layoutY="88.0" strokeType="OUTSIDE" strokeWidth="0.0" text="أهلًا بكِ!." textAlignment="RIGHT" wrappingWidth="99.73675155639648">
+         <font>
+            <Font name="Aldhabi" size="24.0" />
+         </font>
+      </Text>
+      <TextField fx:id="memoName" alignment="CENTER_RIGHT" layoutX="215.0" layoutY="216.0" prefHeight="32.0" prefWidth="360.0" text="اسم الخطة:">
+         <font>
+            <Font name="Simplified Arabic" size="18.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="circleName" alignment="CENTER_RIGHT" layoutX="215.0" layoutY="162.0" prefHeight="32.0" prefWidth="360.0" text="اسم  الحلقة:">
+         <font>
+            <Font name="Simplified Arabic" size="18.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="teacherName" alignment="CENTER_RIGHT" layoutX="215.0" layoutY="107.0" prefHeight="32.0" prefWidth="360.0" text="اسم المشرفة:">
+         <font>
+            <Font name="Simplified Arabic" size="18.0" />
+         </font>
+      </TextField>
+      <Button fx:id="more" layoutX="28.0" layoutY="625.0" mnemonicParsing="false" onAction="#MoreBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #ffffff; -fx-border-color: #527617;">
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="35.0" preserveRatio="true" rotate="180">
+               <image>
+                  <Image url="@../../../imeges/more.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="groups" layoutX="342.0" layoutY="625.0" mnemonicParsing="false" onAction="#GroupsBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #ffffff; -fx-border-color: #527167;">
+         <graphic>
+            <ImageView fitHeight="35" fitWidth="35" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/groups.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="home" layoutX="522.0" layoutY="625.0" mnemonicParsing="false" onAction="#HomeBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #efa949; -fx-border-color: #527617;">
+         <graphic>
+            <ImageView fitHeight="35" fitWidth="35" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/home.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="notification" layoutX="28.0" layoutY="25.0" mnemonicParsing="false" onAction="#NotificationBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #ffffff; -fx-border-color: #527617;">
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="41.0" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/notifications.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fitHeight="321.0" fitWidth="436.0" layoutX="127.0" layoutY="279.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/khota1.png" />
+         </image>
+      </ImageView>
+      <CheckBox fx:id="saturday_done" layoutX="167.0" layoutY="331.0" mnemonicParsing="false" onAction="#sat_done" />
+      <CheckBox fx:id="sunday_done" layoutX="166.0" layoutY="371.0" mnemonicParsing="false" onAction="#sun_done" />
+      <CheckBox fx:id="tuesday_done" layoutX="166.0" layoutY="453.0" mnemonicParsing="false" onAction="#tu_done" />
+      <CheckBox fx:id="monday_done" layoutX="166.0" layoutY="411.0" mnemonicParsing="false" onAction="#m_done" />
+      <CheckBox fx:id="wednesday_done" layoutX="167.0" layoutY="491.0" mnemonicParsing="false" onAction="#w_done" />
+      <CheckBox fx:id="friday_done" layoutX="166.0" layoutY="573.0" mnemonicParsing="false" onAction="#F_done" />
+      <CheckBox fx:id="thursday_done" layoutX="167.0" layoutY="531.0" mnemonicParsing="false" onAction="#th_done" />
+      <ImageView fitHeight="193.0" fitWidth="190.0" layoutX="54.0" layoutY="86.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/icon.png" />
+         </image>
+         <effect>
+            <DropShadow />
+         </effect>
+      </ImageView>
+      <Button fx:id="exam" layoutX="249.0" layoutY="625.0" mnemonicParsing="false" onAction="#ExamBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #ffffff; -fx-border-color: #527617;">
+         <graphic>
+            <ImageView fitHeight="35" fitWidth="35" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imeges/view_exam.jpeg" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</Pane>

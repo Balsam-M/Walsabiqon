@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="558.0" prefWidth="486.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.Chart_Controller">
+   <children>
+      <ImageView fitHeight="555.0" fitWidth="511.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <BarChart fx:id="barChart" layoutX="28.0" layoutY="90.0" legendSide="TOP" prefHeight="433.0" prefWidth="430.0" style="-fx-border-color: #b5c17f;" title="متوسط العلامات في الحلقات" titleSide="BOTTOM">
+        <xAxis>
+          <CategoryAxis side="BOTTOM" />
+        </xAxis>
+        <yAxis>
+          <NumberAxis side="LEFT" />
+        </yAxis>
+      </BarChart>
+      <Text layoutX="143.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="متوسط علامات الطالبات">
+         <font>
+            <Font name="Calibri" size="24.0" />
+         </font>
+         <effect>
+            <DropShadow>
+               <color>
+                  <Color red="0.9372549057006836" green="0.6627451181411743" blue="0.2862745225429535" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Text>
+   </children>
+</Pane>

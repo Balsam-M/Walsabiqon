@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="695.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.UpdateCircle_Controller">
+   <children>
+      <ImageView fitHeight="702.0" fitWidth="613.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="193.0" fitWidth="190.0" layoutX="29.0" layoutY="488.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/icon.png" />
+         </image>
+         <effect>
+            <DropShadow />
+         </effect>
+      </ImageView>
+      <Text layoutX="181.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="تعديل بيانات حلقة" textAlignment="CENTER" wrappingWidth="242.14566040039057">
+         <font>
+            <Font name="Calibri Bold" size="36.0" />
+         </font>
+      </Text>
+      <Text layoutX="399.0" layoutY="199.0" strokeType="OUTSIDE" strokeWidth="0.0" text="رقم للحلقة">
+         <font>
+            <Font name="Calibri" size="24.0" />
+         </font>
+      </Text>
+      <TextField fx:id="CircleId_Text" alignment="CENTER" layoutX="174.0" layoutY="175.0" prefHeight="37.0" prefWidth="149.0" />
+      <Text layoutX="397.0" layoutY="299.0" strokeType="OUTSIDE" strokeWidth="0.0" text="اسم للحلقة">
+         <font>
+            <Font name="Calibri" size="24.0" />
+         </font>
+      </Text>
+      <TextField fx:id="CircleTime_Text" alignment="CENTER" layoutX="174.0" layoutY="376.0" prefHeight="37.0" prefWidth="149.0" />
+      <Text layoutX="350.0" layoutY="401.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" الوقت المناسب للحلقة">
+         <font>
+            <Font name="Calibri" size="24.0" />
+         </font>
+      </Text>
+      <TextField fx:id="circleName_Text" alignment="CENTER" layoutX="174.0" layoutY="275.0" prefHeight="37.0" prefWidth="149.0" />
+      <Button fx:id="add" layoutX="228.0" layoutY="516.0" mnemonicParsing="false" onAction="#addCircle" prefHeight="56.0" prefWidth="171.0" style="-fx-background-color: #b5c17f;" text="حفظ" textAlignment="CENTER">
+         <font>
+            <Font name="Calibri" size="30.0" />
+         </font>
+      </Button>
+      <Button fx:id="arrow" layoutX="539.0" layoutY="27.0" mnemonicParsing="false" onAction="#BackArrow" prefHeight="40.0" prefWidth="42.0" style="-fx-background-color: #FFFFFF;">
+         <graphic>
+            <ImageView fitHeight="29" fitWidth="35" preserveRatio="true" rotate="270">
+               <image>
+                  <Image url="@../../../imeges/share.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</Pane>

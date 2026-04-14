@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="695.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bb.Teacher_Interface1_Controller">
+   <children>
+      <ImageView fitHeight="702.0" fitWidth="613.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/background.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="200.0" fitWidth="145.0" layoutX="34.0" layoutY="471.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/icon.png" />
+         </image>
+         <effect>
+            <DropShadow />
+         </effect>
+      </ImageView>
+      <Text layoutX="437.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="أهلًا بكِ يا معلمة!.">
+         <font>
+            <Font name="Aldhabi" size="36.0" />
+         </font>
+      </Text>
+      <TextField fx:id="teacher_name" alignment="CENTER_RIGHT" layoutX="432.0" layoutY="93.0" />
+      <TextField fx:id="circle_name" alignment="CENTER_RIGHT" layoutX="245.0" layoutY="93.0" />
+      <TextField fx:id="date_of_circle" alignment="CENTER_RIGHT" layoutX="43.0" layoutY="93.0" />
+      <TextArea layoutX="34.0" layoutY="200.0" prefHeight="264.0" prefWidth="546.0" />
+      <Text layoutX="506.0" layoutY="196.0" strokeType="OUTSIDE" strokeWidth="0.0" text="طلابك:" textAlignment="CENTER" wrappingWidth="65.33673095703125">
+         <font>
+            <Font name="Arial" size="21.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="200.0" fitWidth="414.0" layoutX="266.0" layoutY="471.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imeges/teacherInterface1.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="first_stu" alignment="CENTER_RIGHT" layoutX="423.0" layoutY="224.0" />
+      <TextField fx:id="sec_stu" alignment="CENTER_RIGHT" layoutX="423.0" layoutY="269.0" />
+      <TextField fx:id="third_stu" alignment="CENTER_RIGHT" layoutX="423.0" layoutY="309.0" />
+      <TextField fx:id="forth_stu" alignment="CENTER_RIGHT" layoutX="423.0" layoutY="350.0" />
+      <TextField fx:id="fifth_stu" alignment="CENTER_RIGHT" layoutX="423.0" layoutY="394.0" />
+      <Button fx:id="show_info" layoutX="87.0" layoutY="236.0" mnemonicParsing="false" onAction="#show" prefHeight="67.0" prefWidth="224.0" style="-fx-background-color: #EFA949;" text="عرض معلومات الطالبات" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Button fx:id="marks" layoutX="87.0" layoutY="342.0" mnemonicParsing="false" onAction="#view_Marks" prefHeight="67.0" prefWidth="224.0" style="-fx-background-color: #B5C17F;" text="كشف علامات الطالبات" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Button fx:id="circle_report" layoutX="321.0" layoutY="478.0" mnemonicParsing="false" onAction="#Report" prefHeight="40.0" prefWidth="204.0" style="-fx-background-color: #B5C17F;" text="إنشاء تقرير">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Text layoutX="168.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="&quot;ومُعلّمُ القرآنِ مسكٌ خالصٌ فاضَ النَّقاءُ فداؤه الأرواحُ&quot;" textAlignment="CENTER" wrappingWidth="267.49786376953125">
+         <font>
+            <Font name="Arabic Typesetting" size="22.0" />
+         </font>
+      </Text>
+      <Button fx:id="more" layoutX="34.0" layoutY="30.0" mnemonicParsing="false" onAction="#MoreBtn" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: #ffffff; -fx-border-color: #527617;">
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="35.0" preserveRatio="true" rotate="180">
+               <image>
+                  <Image url="@../../../imeges/more.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+   </children>
+</Pane>
